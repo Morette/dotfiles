@@ -1,0 +1,38 @@
+theme = X Tokio
+
+# Transparent background (0 = fully transparent, 1 = opaque)
+background-opacity = 0.7
+background-blur = 0
+
+# Hide the title bar (macOS)
+macos-titlebar-style = hidden
+
+# Font ligatures: Ghostty enables them by default via the "calt" feature.
+# Declared explicitly so it's obvious; use "-calt" to turn them off.
+font-feature = calt
+font-feature = liga
+
+font-family = "JetBrainsMono Nerd Font"
+
+# tmux: Option acts as Alt (opt+h/l -> M-h/M-l)
+macos-option-as-alt = true
+
+# tmux: cmd+h / cmd+l send M-H / M-L (move tab left/right)
+keybind = super+h=text:\x1bH
+keybind = super+l=text:\x1bL
+
+# Padding around the terminal content (in points)
+window-padding-x = 12
+window-padding-y = 12,0
+
+# Keep padding background matching the theme instead of a mismatched edge
+window-padding-color = extend
+
+# Don't ask for confirmation when quitting / closing with running processes
+confirm-close-surface = false
+quit-after-last-window-closed = false
+
+# shift+enter inserts a newline (e.g. multi-line input in Claude Code)
+keybind = shift+enter=text:\x1b\r
+
+font-size=12

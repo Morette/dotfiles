@@ -1,0 +1,2 @@
+.DS_Store
+# plugin managers / generated state live outside the repo (tpm clones into ~/.tmux/plugins)
