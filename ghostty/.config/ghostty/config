@@ -1,5 +1,9 @@
 theme = X Tokio
 
+font-size=10
+
+adjust-cell-height = 10%
+
 # Transparent background (0 = fully transparent, 1 = opaque)
 background-opacity = 0.7
 background-blur = 0
@@ -22,8 +26,8 @@ keybind = super+h=text:\x1bH
 keybind = super+l=text:\x1bL
 
 # Padding around the terminal content (in points)
-window-padding-x = 12
-window-padding-y = 12,0
+window-padding-x = 20
+window-padding-y = 10,0
 
 # Keep padding background matching the theme instead of a mismatched edge
 window-padding-color = extend
@@ -35,4 +39,3 @@ quit-after-last-window-closed = false
 # shift+enter inserts a newline (e.g. multi-line input in Claude Code)
 keybind = shift+enter=text:\x1b\r
 
-font-size=12
