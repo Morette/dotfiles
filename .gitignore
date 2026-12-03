@@ -1,2 +1,18 @@
-.DS_Store
-# plugin managers / generated state live outside the repo (tpm clones into ~/.tmux/plugins)
+/*
+
+!/README.md
+
+!/aerospace/
+!/ghostty/
+!/lazyvim/
+!/sketchybar/
+!/starship/
+!/tmux/
+!/wezterm/
+!/yazi/
+!/zsh/
+
+!/.gitignore
+
+# TPM-managed plugins (reinstall with prefix + I)
+/tmux/.tmux/plugins/
