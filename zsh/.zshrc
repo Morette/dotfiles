@@ -1,7 +1,10 @@
 export GPG_TTY=$(tty)
 export ZSH="$HOME/.oh-my-zsh"
 
-ZSH_THEME="mrtazz" # set by `omz`
+# ZSH_THEME="mrtazz" # set by `omz`
+
+autoload -U promptinit; promptinit
+prompt typewritten
 
 plugins=(git zsh-syntax-highlighting tmux npm)
 
@@ -19,6 +22,10 @@ source $ZSH/oh-my-zsh.sh
 alias vi='nvim'
 alias lg='lazygit'
 alias ld='lazydocker'
+
+alias rm='trash' # use trash instead of rm
+
+alias c='copilot --allow-all-tools --allow-all-paths'
 
 ## git
 alias gco="git checkout"
@@ -38,6 +45,8 @@ eval "$(zoxide init zsh)"
 export NVM_DIR="$HOME/.nvm"
 [ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh"  # This loads nvm
 [ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"
+
+export PATH="$HOME/.local/bin:$PATH"
 
 # ghostty CLI (the brew cask only installs the .app; the binary lives inside the bundle)
 export PATH="$PATH:/Applications/Ghostty.app/Contents/MacOS"
