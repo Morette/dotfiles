@@ -6,13 +6,16 @@ export ZSH="$HOME/.oh-my-zsh"
 autoload -U promptinit; promptinit
 prompt typewritten
 
-plugins=(git zsh-syntax-highlighting tmux npm)
+plugins=(git zsh-syntax-highlighting tmux npm dotenv)
 
 # tmux plugin (must be set before oh-my-zsh.sh is sourced)
 ZSH_TMUX_AUTOSTART=true                  # start tmux automatically on shell launch
 ZSH_TMUX_AUTOCONNECT=true                # attach to an existing session instead of creating a new one
 ZSH_TMUX_DEFAULT_SESSION_NAME="main"     # session to attach to / create
 ZSH_TMUX_AUTOQUIT=false                  # keep terminal open after detaching/exiting tmux
+
+# skip dotenv prompt to load .env
+ZSH_DOTENV_PROMPT=false
 
 # oh-my-zsh must load BEFORE our aliases, otherwise its plugins (e.g. git: gl='git pull')
 # overwrite them
