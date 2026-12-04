@@ -3,6 +3,7 @@ export ZSH="$HOME/.oh-my-zsh"
 
 # ZSH_THEME="mrtazz" # set by `omz`
 
+fpath+=(/opt/homebrew/share/zsh/site-functions)  # brew-installed prompt themes (typewritten)
 autoload -U promptinit; promptinit
 prompt typewritten
 
