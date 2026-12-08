@@ -27,7 +27,7 @@ keybind = super+h=text:\x1bH
 keybind = super+l=text:\x1bL
 
 # Padding around the terminal content (in points)
-window-padding-x = 20
+window-padding-x = 10,0
 window-padding-y = 10,0
 
 # Keep padding background matching the theme instead of a mismatched edge
