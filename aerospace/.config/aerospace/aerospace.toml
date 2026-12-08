@@ -13,8 +13,8 @@ after-login-command = []
 after-startup-command = [
    # JankyBorders has a built-in detection of already running process,
    # so it won't be run twice on AeroSpace restart
-   'exec-and-forget borders active_color=0xffe1e3e4 inactive_color=0xff494d64 width=5.0',
-   'exec-and-forget sketchybar'
+   'exec-and-forget borders active_color=0xffe1e3e4 inactive_color=0xff494d64 width=5.0'
+   # 'exec-and-forget sketchybar'
 ]
 
 # Start AeroSpace at login
@@ -71,7 +71,7 @@ preset = 'qwerty'
     inner.vertical =      15
     outer.left =          15
     outer.bottom =        15
-    outer.top =           [{ monitor."Built-in Retina Display" = 10 }, 45]
+    outer.top =           [{ monitor."Built-in Retina Display" = 10 }, 10]
     outer.right =         15
 
 # 'main' binding mode declaration
