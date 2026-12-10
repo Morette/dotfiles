@@ -27,6 +27,12 @@ alias vi='nvim'
 alias lg='lazygit'
 alias ld='lazydocker'
 
+alias push='git push origin'
+alias pull='git pull'
+
+alias ctx='kubectx'
+alias ctl='kubectl'
+
 alias rm='trash' # use trash instead of rm
 
 alias c='copilot --allow-all-tools --allow-all-paths'
