@@ -58,6 +58,14 @@ export NVM_DIR="$HOME/.nvm"
 
 export PATH="$HOME/.local/bin:$PATH"
 
+# export the config home
+export XDG_CONFIG_HOME="$HOME/.config"
+
 # ghostty CLI (the brew cask only installs the .app; the binary lives inside the bundle)
 export PATH="$PATH:/Applications/Ghostty.app/Contents/MacOS"
 
+# use config file for k9s
+export K9S_CONFIG_DIR=~/.config/k9s
+
+# default password for psql
+export PGPASSWORD='postgres'
