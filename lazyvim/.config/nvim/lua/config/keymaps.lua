@@ -14,3 +14,15 @@ end, { desc = "Kill Buffer" })
 
 -- save the current file with <leader>w
 vim.keymap.set("n", "<leader>w", "<cmd>write<cr>", { desc = "Save File" })
+
+-- navigate git changes: gj / gk jump to the previous / next hunk in the buffer,
+-- gh lists every hunk in the repo in a snacks picker (one entry per hunk)
+vim.keymap.set("n", "gj", function()
+  require("gitsigns").nav_hunk("prev")
+end, { desc = "Prev Git Hunk" })
+vim.keymap.set("n", "gk", function()
+  require("gitsigns").nav_hunk("next")
+end, { desc = "Next Git Hunk" })
+vim.keymap.set("n", "gh", function()
+  Snacks.picker.git_diff({ group = false })
+end, { desc = "Git Hunks" })
