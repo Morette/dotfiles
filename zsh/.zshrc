@@ -7,7 +7,15 @@ fpath+=(/opt/homebrew/share/zsh/site-functions)  # brew-installed prompt themes 
 autoload -U promptinit; promptinit
 prompt typewritten
 
-plugins=(git zsh-syntax-highlighting tmux npm dotenv)
+plugins=(
+  git
+  zsh-syntax-highlighting
+  tmux
+  npm
+  dotenv
+  fzf
+  docker
+)
 
 # tmux plugin (must be set before oh-my-zsh.sh is sourced)
 ZSH_TMUX_AUTOSTART=true                  # start tmux automatically on shell launch
@@ -69,3 +77,6 @@ export K9S_CONFIG_DIR=~/.config/k9s
 
 # default password for psql
 export PGPASSWORD='postgres'
+
+# changing docker sock, specially because of grype
+export DOCKER_HOST=unix://$HOME/.colima/default/docker.sock
