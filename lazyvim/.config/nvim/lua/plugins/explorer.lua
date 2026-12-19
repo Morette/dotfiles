@@ -105,8 +105,13 @@ return {
     "folke/snacks.nvim",
     opts = {
       picker = {
+        icons = {
+          -- eye = untracked (not in git yet), eye-closed = ignored by .gitignore
+          git = { untracked = "󰈈", ignored = "󰈉" },
+        },
         sources = {
           explorer = {
+            ignored = true, -- show ignored files (dimmed, with the eye-closed icon)
             actions = preview_actions,
             win = {
               list = { keys = vim.tbl_extend("force", nav_keys, preview_keys) },
